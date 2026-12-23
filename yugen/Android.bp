@@ -1,0 +1,23 @@
+// Replaces the stock privapp_whitelist_com.android.dialer for the renamed package.
+prebuilt_etc {
+    name: "privapp_whitelist_com.yugen.dialer",
+    src: "privapp-permissions-com.yugen.dialer.xml",
+    sub_dir: "permissions",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "YugenDialerFrameworkOverlay",
+    resource_dirs: ["overlay_framework/res"],
+    manifest: "overlay_framework/AndroidManifest.xml",
+    sdk_version: "current",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "YugenDialerTelecomOverlay",
+    resource_dirs: ["overlay_telecom/res"],
+    manifest: "overlay_telecom/AndroidManifest.xml",
+    sdk_version: "current",
+    product_specific: true,
+}

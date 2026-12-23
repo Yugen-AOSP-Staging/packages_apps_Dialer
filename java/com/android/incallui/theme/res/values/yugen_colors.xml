@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="yugen_bg">#FF000000</color>
+  <color name="yugen_surface">#FF1C1C1E</color>
+  <color name="yugen_surface_glass">#66FFFFFF</color>
+  <color name="yugen_surface_glass_dim">#33FFFFFF</color>
+  <color name="yugen_glass_stroke">#40FFFFFF</color>
+  <color name="yugen_on_surface">#FFFFFFFF</color>
+  <color name="yugen_on_surface_dim">#B3FFFFFF</color>
+  <color name="yugen_call_green">#FF1F9140</color>
+  <color name="yugen_end_red">#FFDB1A22</color>
+  <color name="yugen_dot">#FFFFFFFF</color>
+</resources>

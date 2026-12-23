@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="yugen_about_title">About</string>
+  <string name="yugen_app_name_about" translatable="false">Yugen Dialer</string>
+  <string name="yugen_about_tagline">The phone app built for Yugen AOSP</string>
+  <string name="yugen_about_project_header">Project</string>
+  <string name="yugen_about_project_title" translatable="false">Yugen AOSP</string>
+  <string name="yugen_about_project_sub">This dialer ships with and is built together with the Yugen AOSP ROM</string>
+  <string name="yugen_about_made_by_header">Made by</string>
+  <string name="yugen_about_author_name" translatable="false">Anshuman X</string>
+  <string name="yugen_about_author_sub">Android developer and custom ROM maintainer</string>
+  <string name="yugen_about_links_header">Links</string>
+  <string name="yugen_about_github_title">GitHub</string>
+  <string name="yugen_about_github_sub" translatable="false">github.com/maxxcodebug</string>
+  <string name="yugen_about_telegram_title">Telegram</string>
+  <string name="yugen_about_telegram_sub" translatable="false">\@AnshumanAhirwar</string>
+  <string name="yugen_about_org_title">Yugen AOSP on GitHub</string>
+  <string name="yugen_about_org_sub" translatable="false">github.com/Yugen-AOSP-Staging</string>
+  <string name="yugen_about_credits_header">Credits</string>
+  <string name="yugen_about_bcr_title">Basic Call Recorder</string>
+  <string name="yugen_about_bcr_sub">Call recording by BCR (GPL-3.0)</string>
+  <string name="yugen_about_lineage_title">LineageOS Dialer</string>
+  <string name="yugen_about_lineage_sub">Based on the LineageOS and AOSP Dialer (Apache-2.0)</string>
+  <string name="yugen_about_version">Version %1$s</string>
+  <string name="yugen_about_package">Package %1$s</string>
+  <!-- Edit these URLs to point at your own pages -->
+  <string name="yugen_url_github" translatable="false">https://github.com/maxxcodebug</string>
+  <string name="yugen_url_telegram" translatable="false">https://t.me/AnshumanAhirwar</string>
+  <string name="yugen_url_org" translatable="false">https://github.com/Yugen-AOSP-Staging</string>
+  <string name="yugen_url_bcr" translatable="false">https://github.com/chenxiaolong/BCR</string>
+  <string name="yugen_url_lineage" translatable="false">https://github.com/LineageOS/android_packages_apps_Dialer</string>
+</resources>

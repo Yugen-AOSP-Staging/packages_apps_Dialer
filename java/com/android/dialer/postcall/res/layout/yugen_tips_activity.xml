@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FF000000" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/yugen_back" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="40dp" android:layout_marginStart="10dp" android:padding="10dp"
+        android:text="←" android:textColor="#FFFFFFFF" android:textSize="28sp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:layout_marginTop="12dp"
+        android:fontFamily="serif" android:text="@string/yugen_tips_title"
+        android:textColor="#FFFFFFFF" android:textSize="38sp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="10dp" android:layout_marginTop="16dp"
+        android:text="@string/yugen_tips_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+      <LinearLayout android:id="@+id/yugen_tip_slide" android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:layout_margin="4dp" android:padding="16dp"
+          android:background="@drawable/yugen_card_dark" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="110dp"
+            android:gravity="center" android:text="○ · · · ●" android:textColor="#FFFFFFFF" android:textSize="22sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="@string/yugen_tip_slide_title" android:textColor="#FFFFFFFF" android:textSize="18sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/yugen_tip_slide_sub" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+      </LinearLayout>
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+          android:layout_weight="1" android:layout_margin="4dp" android:padding="16dp"
+          android:background="@drawable/yugen_card_dark" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="110dp"
+            android:gravity="center" android:text="🔕" android:textSize="40sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="@string/yugen_tip_spam_title" android:textColor="#FFFFFFFF" android:textSize="18sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+            android:text="@string/yugen_tip_spam_sub" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+      </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="10dp" android:layout_marginTop="28dp"
+        android:text="@string/yugen_feedback_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <include android:id="@+id/yugen_item_feedback" layout="@layout/yugen_row_item"/>
+    <include android:id="@+id/yugen_item_bug" layout="@layout/yugen_row_item"/>
+    <include android:id="@+id/yugen_item_support" layout="@layout/yugen_row_item"/>
+  </LinearLayout>
+</ScrollView>

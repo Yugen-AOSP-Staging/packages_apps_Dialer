@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="YugenWindowAnimation" parent="@android:style/Animation.Activity">
+    <item name="android:activityOpenEnterAnimation">@anim/yugen_enter</item>
+    <item name="android:activityOpenExitAnimation">@anim/yugen_hold</item>
+    <item name="android:activityCloseEnterAnimation">@anim/yugen_hold</item>
+    <item name="android:activityCloseExitAnimation">@anim/yugen_exit</item>
+  </style>
+</resources>

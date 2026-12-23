@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default dialer role holder -->
+    <string name="config_defaultDialer" translatable="false">com.yugen.dialer</string>
+</resources>

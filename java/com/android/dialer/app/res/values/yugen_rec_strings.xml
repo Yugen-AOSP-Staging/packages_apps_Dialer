@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="yugen_rec_title">Call recording</string>
+  <string name="yugen_rec_category_main">Recording</string>
+  <string name="yugen_rec_category_options">Options</string>
+  <string name="yugen_rec_enable_title">Record calls automatically</string>
+  <string name="yugen_rec_enable_summary">Powered by BCR. Calls are saved as audio files on this device.</string>
+  <string name="yugen_rec_open_title">Open recordings</string>
+  <string name="yugen_rec_open_summary">Browse saved call recordings</string>
+  <string name="yugen_rec_rules_title">Recording rules</string>
+  <string name="yugen_rec_rules_summary">Choose which contacts and calls are recorded</string>
+  <string name="yugen_rec_format_title">Output format</string>
+  <string name="yugen_rec_dir_title">Output folder</string>
+  <string name="yugen_rec_advanced_title">Advanced</string>
+  <string name="yugen_rec_advanced_summary">Filename template, retention, minimum duration</string>
+  <string name="yugen_rec_unavailable">Call recorder is not installed in this build</string>
+  <string name="yugen_theme_title">Call screen theme</string>
+  <string name="yugen_rec_category_output">Output</string>
+</resources>

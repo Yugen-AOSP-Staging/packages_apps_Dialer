@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="yugen_tips_title">Tips and feedback</string>
+  <string name="yugen_tips_header">Tips</string>
+  <string name="yugen_tip_slide_title">Slide to answer</string>
+  <string name="yugen_tip_slide_sub">Slide the circle right on the call screen</string>
+  <string name="yugen_tip_spam_title">Spam stays quiet</string>
+  <string name="yugen_tip_spam_sub">Flagged calls are silenced and kept in Recents</string>
+  <string name="yugen_feedback_header">Feedback</string>
+  <string name="yugen_send_feedback">Send feedback</string>
+  <string name="yugen_report_bug">Report a bug</string>
+  <string name="yugen_support_project">Support Yugen</string>
+  <string name="yugen_feedback_hint">Describe what happened</string>
+  <string name="yugen_bug_hint">What went wrong? Steps to make it happen again help a lot.</string>
+  <string name="yugen_attach_title">Attach screenshot</string>
+  <string name="yugen_attach_sub">Optional · helps us see the problem</string>
+  <string name="yugen_device_info_title">Include device info</string>
+  <string name="yugen_device_info_sub">Build and device model only, no personal data</string>
+  <string name="yugen_send">Send</string>
+  <string name="yugen_or_email">Or email %1$s</string>
+  <!-- Set this to your real address before shipping -->
+  <string name="yugen_feedback_email" translatable="false">feedback@example.com</string>
+  <string name="yugen_support_url" translatable="false">https://github.com/Yugen-AOSP-Staging</string>
+  <string name="yugen_slide_title">Slide to answer</string>
+  <string name="yugen_how_it_works">How it works</string>
+  <string name="yugen_step1_title">Touch the circle</string>
+  <string name="yugen_step1_sub">At the bottom of the incoming call screen</string>
+  <string name="yugen_step2_title">Slide it right</string>
+  <string name="yugen_step2_sub">Let go on the green phone to answer</string>
+  <string name="yugen_step3_title">Slide left to decline</string>
+  <string name="yugen_step3_sub">Or tap Message to send a quick reply</string>
+  <string name="yugen_got_it">Got it</string>
+</resources>

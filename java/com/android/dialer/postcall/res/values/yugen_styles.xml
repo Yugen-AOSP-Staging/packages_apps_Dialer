@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="YugenPcButton">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">match_parent</item>
+    <item name="android:layout_weight">1</item>
+    <item name="android:layout_margin">5dp</item>
+    <item name="android:background">@drawable/yugen_btn_bg</item>
+    <item name="android:gravity">center</item>
+    <item name="android:drawablePadding">8dp</item>
+    <item name="android:paddingTop">16dp</item>
+    <item name="android:paddingBottom">12dp</item>
+    <item name="android:textColor">#FFFFFFFF</item>
+    <item name="android:textSize">16sp</item>
+  </style>
+  <style name="Theme.YugenPostCall" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@android:color/black</item>
+    <item name="android:windowAnimationStyle">@style/YugenWindowAnimation</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowLightStatusBar">false</item>
+  </style>
+</resources>

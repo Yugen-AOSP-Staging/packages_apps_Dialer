@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FF000000" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/yugen_back" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="40dp" android:layout_marginStart="10dp" android:padding="10dp"
+        android:text="←" android:textColor="#FFFFFFFF" android:textSize="28sp"/>
+    <TextView android:id="@+id/yugen_fb_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:layout_marginTop="12dp" android:layout_marginBottom="16dp"
+        android:fontFamily="serif" android:textColor="#FFFFFFFF" android:textSize="38sp"/>
+    <EditText android:id="@+id/yugen_fb_text" android:layout_width="match_parent" android:layout_height="220dp"
+        android:layout_margin="4dp" android:background="@drawable/yugen_card_dark" android:gravity="top|start"
+        android:padding="20dp" android:textColor="#FFFFFFFF" android:textColorHint="#80FFFFFF" android:textSize="17sp"/>
+    <include android:id="@+id/yugen_fb_attach" layout="@layout/yugen_row_item"/>
+    <LinearLayout android:id="@+id/yugen_fb_info_row" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="72dp" android:gravity="center_vertical" android:orientation="horizontal"
+        android:padding="20dp" android:layout_marginTop="2dp" android:background="@drawable/yugen_card_dark">
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/yugen_device_info_title" android:textColor="#FFFFFFFF" android:textSize="18sp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/yugen_device_info_sub" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+      </LinearLayout>
+      <Switch android:id="@+id/yugen_fb_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true"/>
+    </LinearLayout>
+    <TextView android:id="@+id/yugen_fb_send" android:layout_width="match_parent" android:layout_height="64dp"
+        android:layout_marginTop="28dp" android:layout_marginStart="4dp" android:layout_marginEnd="4dp"
+        android:background="@drawable/yugen_btn_white_bg" android:gravity="center"
+        android:text="@string/yugen_send" android:textColor="#FF000000" android:textSize="18sp"/>
+    <TextView android:id="@+id/yugen_fb_email" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="16dp" android:textColor="#99FFFFFF" android:textSize="16sp"/>
+  </LinearLayout>
+</ScrollView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="yugen_call_ended">Call ended</string>
+  <string name="yugen_call_back">Call back</string>
+  <string name="yugen_message">Message</string>
+  <string name="yugen_contact">Contact</string>
+  <string name="yugen_note">Note</string>
+  <string name="yugen_remind_me">Remind me</string>
+  <string name="yugen_close">Close</string>
+  <string name="yugen_remind_15m">In 15 minutes</string>
+  <string name="yugen_remind_1h">In 1 hour</string>
+  <string name="yugen_remind_3h">In 3 hours</string>
+  <string name="yugen_note_hint">Note about this call</string>
+  <string name="yugen_save">Save</string>
+  <string name="yugen_reminder_title">Call back %1$s</string>
+</resources>

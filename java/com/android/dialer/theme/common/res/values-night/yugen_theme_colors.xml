@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="yugen_card_color">#FF1C1C1E</color>
+  <color name="yugen_nav_pill_color">#FF1C1C1E</color>
+  <color name="yugen_nav_pill_stroke">#22FFFFFF</color>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FF000000" android:fillViewport="true">
+  <LinearLayout android:id="@+id/yugen_about_root" android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="12dp">
+    <TextView android:id="@+id/yugen_back" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="40dp" android:layout_marginStart="10dp" android:padding="10dp"
+        android:text="←" android:textColor="#FFFFFFFF" android:textSize="28sp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginStart="10dp" android:layout_marginTop="8dp"
+        android:fontFamily="serif" android:text="@string/yugen_about_title"
+        android:textColor="#FFFFFFFF" android:textSize="38sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="4dp" android:layout_marginTop="16dp" android:padding="24dp"
+        android:background="@drawable/yugen_card_dark" android:orientation="vertical" android:gravity="center_horizontal">
+      <com.android.dialer.widget.DotMatrixView android:id="@+id/yugen_about_ring"
+          android:layout_width="180dp" android:layout_height="180dp"/>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-20dp"
+          android:fontFamily="serif" android:text="@string/yugen_app_name_about" android:textColor="#FFFFFFFF" android:textSize="28sp"/>
+      <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+          android:text="@string/yugen_about_tagline" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+      <TextView android:id="@+id/yugen_about_version" android:layout_width="wrap_content" android:layout_height="wrap_content"
+          android:layout_marginTop="12dp" android:fontFamily="monospace" android:textColor="#CCFFFFFF" android:textSize="12sp"/>
+      <TextView android:id="@+id/yugen_about_package" android:layout_width="wrap_content" android:layout_height="wrap_content"
+          android:layout_marginTop="2dp" android:fontFamily="monospace" android:textColor="#99FFFFFF" android:textSize="12sp"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_marginTop="24dp"
+        android:text="@string/yugen_about_project_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <include android:id="@+id/yugen_about_project" layout="@layout/yugen_row_item"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_marginTop="24dp"
+        android:text="@string/yugen_about_made_by_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <include android:id="@+id/yugen_about_author" layout="@layout/yugen_row_item"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_marginTop="24dp"
+        android:text="@string/yugen_about_links_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <include android:id="@+id/yugen_about_github" layout="@layout/yugen_row_item"/>
+    <include android:id="@+id/yugen_about_telegram" layout="@layout/yugen_row_item"/>
+    <include android:id="@+id/yugen_about_org" layout="@layout/yugen_row_item"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10dp" android:layout_marginTop="24dp"
+        android:text="@string/yugen_about_credits_header" android:textColor="#99FFFFFF" android:textSize="14sp"/>
+    <include android:id="@+id/yugen_about_bcr" layout="@layout/yugen_row_item"/>
+    <include android:id="@+id/yugen_about_lineage" layout="@layout/yugen_row_item"/>
+    <View android:layout_width="match_parent" android:layout_height="40dp"/>
+  </LinearLayout>
+</ScrollView>
